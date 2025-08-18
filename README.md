@@ -27,3 +27,4 @@ Esta app no solo nos hace más conscientes, sino que también agiliza la respues
 
 ## Diagrama de clases
 
+![](https://github.com/Juuantellez1/EcoGuardian/raw/main/DiagramaDeClases.png)
