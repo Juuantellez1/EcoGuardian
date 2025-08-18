@@ -26,5 +26,5 @@ Esta app no solo nos hace más conscientes, sino que también agiliza la respues
 | 12  | Login de Usuario                     | El usuario registrado puede iniciar sesión para acceder a su cuenta.           | - Mostrar formulario de login (email, contraseña)<br>- Validar credenciales<br>- Login exitoso y redirección al dashboard |
 
 ## Diagrama de clases
+<img width="1431" height="790" alt="DiagramaDeClases drawio" src="https://github.com/user-attachments/assets/75f11eda-6e1b-460f-8372-6d1d32edae13" />
 
-![](https://github.com/Juuantellez1/EcoGuardian/raw/main/DiagramaDeClases.png)
