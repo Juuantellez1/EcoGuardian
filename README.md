@@ -1,5 +1,6 @@
 # EcoGuardian  
-**Team Dinamita**
+**Team Dinamita**![](https://github.com/user-attachments/assets/0d942ded-fe8f-4094-a4bb-7c0df71a1f6c)
+
 
 ## Descripción
 
@@ -27,4 +28,6 @@ Esta app no solo nos hace más conscientes, sino que también agiliza la respues
 
 ## Diagrama de clases
 <img width="1431" height="790" alt="DiagramaDeClases drawio" src="https://github.com/user-attachments/assets/75f11eda-6e1b-460f-8372-6d1d32edae13" />
+
+## Mockups
 
